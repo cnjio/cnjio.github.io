@@ -16,10 +16,20 @@ html {
     scroll-behavior: smooth;
 }
 
-body {
+/* body {
     background-image: url("../img/portfolio-background.jpg");
     background-repeat: no-repeat;
     background-color: var(--background-color);
+} */
+body {
+    background-color: var(--background-color);
+}
+#home {
+    background-image: url("../img/portfolio-background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; /* zorgt ervoor dat de width 100% is */
+    background-position: center; /* weet ik nog niet */
+    height: 100vh;
 }
 
 /* Home */

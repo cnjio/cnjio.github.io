@@ -1,283 +1,344 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </head>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-  <link rel="stylesheet" href="css/style.css" />
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script>
-</head>
-
-<body>
-  <!-- Header -->
-  <div class="container-fluid bg-black p-0">
-    <div class="row bar">
-      <div class="col-md-2"></div>
-      <div class="col col-md-8">
-        <!-- navbar -->
-        <nav class="navbar navbar-expand-lg fixed-top bg-black opacity-75">
-          <div class="container-fluid">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse d-flex justify-content-evenly" id="navbarNav">
-              <ul class="navbar-nav">
-                <li class="nav-item">
-                  <a class="nav-link text-white fs-2 px-5" aria-current="page" href="#home">Home</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white fs-2 px-5" href="#about-me">Over mij</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white fs-2 px-5" href="#about-portfolio">Portfolio</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white fs-2 px-5" href="#projects">Projecten</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white fs-2 px-5" href="#contact">Contact</a>
-                </li>
-              </ul>
+  <body>
+    <!-- Header -->
+    <div class="container-fluid bg-black p-0">
+      <div class="row bar">
+        <div class="col-md-2"></div>
+        <div class="col col-md-8">
+          <!-- navbar -->
+          <nav class="navbar navbar-expand-lg fixed-top bg-black opacity-75">
+            <div class="container-fluid">
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div
+                class="collapse navbar-collapse d-flex justify-content-evenly"
+                id="navbarNav"
+              >
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a
+                      class="nav-link text-white fs-2 px-5"
+                      aria-current="page"
+                      href="#home"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-white fs-2 px-5" href="#about-me"
+                      >Over mij</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a
+                      class="nav-link text-white fs-2 px-5"
+                      href="#about-portfolio"
+                      >Portfolio</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-white fs-2 px-5" href="#projects"
+                      >Projecten</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link text-white fs-2 px-5" href="#contact"
+                      >Contact</a
+                    >
+                  </li>
+                </ul>
+              </div>
             </div>
+          </nav>
+        </div>
+        <div class="col-md-2"></div>
+      </div>
+    </div>
+
+    <!-- Intro -->
+    <div class="container-fluid text-white" id="home">
+      <div class="container-md intro justify-content-center">
+        <div class="row">
+          <div class="col-md-12 d-flex justify-content-center">
+            <h2 class="portfolio mb-5">Portfolio</h2>
           </div>
-        </nav>
+        </div>
       </div>
-      <div class="col-md-2"></div>
-    </div>
-  </div>
-
-  <!-- Intro -->
-  <div class="container-fluid text-white" id="home">
-    <div class="container-md intro justify-content-center">
-      <div class="row">
-        <div class="col-md-12 d-flex justify-content-center">
-          <h2 class="portfolio mb-5">Portfolio</h2>
+      <div class="container-md">
+        <div class="row">
+          <div class="col-md-12 d-flex flex-column align-items-center">
+            <h1 class="chrs mt-5">Christopher Njio</h1>
+            <h2 class="soft-d ff-light">Software developer</h2>
+          </div>
         </div>
       </div>
     </div>
-    <div class="container-md">
-      <div class="row">
-        <div class="col-md-12 d-flex flex-column align-items-center">
-          <h1 class="chrs mt-5">Christopher Njio</h1>
-          <h2 class="soft-d ff-light">Software developer</h2>
+
+    <!-- Over mij -->
+    <div class="container-fluid about-me text-white pt-5" id="about-me">
+      <div class="container-md">
+        <div class="row">
+          <div class="col-md-2"></div>
+          <div class="col-md-4 pt-5">
+            <h2>Over mij</h2>
+          </div>
+          <div class="col-md-6"></div>
+        </div>
+      </div>
+      <div class="container-md">
+        <div class="row">
+          <div class="col-md-1"></div>
+          <div class="col-md-5">
+            <p class="fs-2">
+              Ik ben een software developer en ik kan en leer:
+              <br />
+              Html
+              <br />
+              Css
+              <br />
+              Js
+            </p>
+          </div>
+          <div class="col-md-6 selfie-container">
+            <img src="img/selfie.jpg" class="img-fluid" alt="" />
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- Over mij -->
-  <div class="container-fluid about-me text-white pt-5" id="about-me">
-    <div class="container-md">
+    <!-- Over mijn Portfolio-->
+    <div class="container-fluid about-portfolio" id="about-portfolio">
       <div class="row">
         <div class="col-md-2"></div>
-        <div class="col-md-4 pt-5">
-          <h2>Over mij</h2>
+        <div class="col-md-8">
+          <h2 class="text-white d-flex justify-content-center">
+            Over mijn portfolio
+          </h2>
         </div>
-        <div class="col-md-6"></div>
+        <div class="col-md-2"></div>
       </div>
     </div>
-    <div class="container-md">
+    <div class="container-fluid">
       <div class="row">
-        <div class="col-md-1"></div>
-        <div class="col-md-5">
-          <p class="fs-2">
-            Ik ben een software developer en ik kan en leer:
-            <br />
-            Html
-            <br />
-            Css
-            <br />
-            Js
+        <div class="col-md-4"></div>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="about-my-portfolio.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="img/portfolio.PNG"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Over mijn portfolio</h2>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4"></div>
+      </div>
+    </div>
+
+    <!-- Projecten -->
+    <div class="container-fluid" id="projects">
+      <div class="container-md">
+        <div class="row">
+          <div class="col-md-2"></div>
+          <div class="col-md-8 d-flex justify-content-center">
+            <h2 class="text-white">Projecten</h2>
+          </div>
+          <div class="col-md-2"></div>
+        </div>
+      </div>
+    </div>
+    <div class="container fluid">
+      <div class="row">
+        <div class="col-md-2"></div>
+        <div class="col-md-8 d-flex justify-content-center text-white">
+          <p class="fs-5">
+            Ik heb samen met verschillende groepen een paar projecten gemaakt
+            met HTML, CSS en JS.​
           </p>
         </div>
-        <div class="col-md-6 selfie-container">
-          <img src="img/selfie.jpg" class="img-fluid" alt="" />
-        </div>
+        <div class="col-md-2"></div>
       </div>
     </div>
-  </div>
 
-  <!-- Over mijn Portfolio-->
-  <div class="container-fluid about-portfolio" id="about-portfolio">
-    <div class="row">
-      <div class="col-md-2"></div>
-      <div class="col-md-8">
-        <h2 class="text-white  d-flex justify-content-center">Over mijn portfolio</h2>
-      </div>
-      <div class="col-md-2"></div>
-    </div>
-  </div>
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-md-4"></div>
-      <div class="col-md-4 bg-dark p-2">
-        <a href="about-my-portfolio.html">
-          <div class="content img-fluid text-center">
-            <img src="img/portfolio.PNG" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Over mijn portfolio</h2>
-            </div>
-          </div>
-        </a>
-      </div>
-      <div class="col-md-4"></div>
-    </div>
-  </div>
-
-  <!-- Projecten -->
-  <div class="container-fluid" id="projects">
-    <div class="container-md">
+    <!-- Cards -->
+    <!-- Hoger lager -->
+    <div class="container-fluid">
       <div class="row">
         <div class="col-md-2"></div>
-        <div class="col-md-8 d-flex justify-content-center">
-          <h2 class="text-white">Projecten</h2>
-        </div>
-        <div class="col-md-2"></div>
-      </div>
-    </div>
-  </div>
-  <div class="container fluid">
-    <div class="row">
-      <div class="col-md-2"></div>
-      <div class="col-md-8 d-flex justify-content-center text-white">
-        <p class="fs-5">
-          Ik heb samen met verschillende groepen een paar projecten gemaakt
-          met HTML, CSS en JS.​
-        </p>
-      </div>
-      <div class="col-md-2"></div>
-    </div>
-  </div>
-
-  <!-- Cards -->
-  <!-- Hoger lager -->
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-md-2"></div>
-      <div class="col-md-4 bg-dark p-2">
-        <a href="hoger-lager.html">
-          <div class="content img-fluid text-center">
-            <img src="/img/hoger-lager.png" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Hoger-lager</h2>
-              <p class="decription fs-5">Dit is een gokspel met dobbelstenen.</p>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="hoger-lager.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="/img/hoger-lager.png"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Hoger-lager</h2>
+                <p class="decription fs-5">
+                  Dit is een gokspel met dobbelstenen.
+                </p>
+              </div>
             </div>
-          </div>
-        </a>
-      </div>
+          </a>
+        </div>
         <!-- Wack a mole -->
-      <div class="col-md-4 bg-dark p-2">
-        <a href="wack-a-mole.html">
-          <div class="content img-fluid text-center">
-            <img src="img/hole-with-mole.png" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Wack a mole</h2>
-              <p class="decription fs-5">Dit is wack a mole.</p>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="wack-a-mole.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="img/hole-with-mole.png"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Wack a mole</h2>
+                <p class="decription fs-5">Dit is wack a mole.</p>
+              </div>
             </div>
-          </div>
-        </a>
+          </a>
+        </div>
+        <div class="col-md-2"></div>
       </div>
-      <div class="col-md-2"></div>
     </div>
-  </div>
 
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-md-2"></div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2"></div>
         <!-- Flappy bird -->
-      <div class="col-md-4 bg-dark p-2">
-        <a href="flappy-bird.html">
-          <div class="content img-fluid text-center">
-            <img src="img/flappy-bird.png" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Flappy bird</h2>
-              <p class="decription fs-5">Dit is flappy bird.</p>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="flappy-bird.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="img/flappy-bird.png"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Flappy bird</h2>
+                <p class="decription fs-5">Dit is flappy bird.</p>
+              </div>
             </div>
-          </div>
-        </a>
-      </div>
+          </a>
+        </div>
         <!-- Webcatalogus -->
-      <div class="col-md-4 bg-dark p-2">
-        <a href="webcatalogus.html">
-          <div class="content img-fluid text-center">
-            <img src="img/webcatalogus.PNG" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Webcatalogus</h2>
-              <p class="decription fs-5">Dit is mijn webcatalogus.</p>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="webcatalogus.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="img/webcatalogus.PNG"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Webcatalogus</h2>
+                <p class="decription fs-5">Dit is mijn webcatalogus.</p>
+              </div>
             </div>
-          </div>
-        </a>
+          </a>
+        </div>
+        <div class="col-md-2"></div>
       </div>
-      <div class="col-md-2"></div>
     </div>
-  </div>
 
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-md-2"></div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-2"></div>
         <!-- Dashboard -->
-      <div class="col-md-4 bg-dark p-2">
-        <a href="dashboard.html">
-          <div class="content img-fluid text-center">
-            <img src="img/dashboard.PNG" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Dashboard</h2>
-              <p class="decription fs-5">Dit is mijn dashboard project.</p>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="dashboard.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="img/dashboard.PNG"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Dashboard</h2>
+                <p class="decription fs-5">Dit is mijn dashboard project.</p>
+              </div>
             </div>
-          </div>
-        </a>
-      </div>
+          </a>
+        </div>
         <!-- Escapr room -->
-      <div class="col-md-4 bg-dark p-2">
-        <a href="escape-room.html">
-          <div class="content img-fluid text-center">
-            <img src="img/escape-room.png" class="img-fluid" alt="foto van hoger lager">
-            <div class="text-project">
-              <h2 class="fw-bold pb-3">Escape room</h2>
-              <p class="decription fs-5">Dit is een escape room.</p>
+        <div class="col-md-4 bg-dark p-2">
+          <a href="escape-room.html">
+            <div class="content img-fluid text-center">
+              <img
+                src="img/escape-room.png"
+                class="img-fluid"
+                alt="foto van hoger lager"
+              />
+              <div class="text-project">
+                <h2 class="fw-bold pb-3">Escape room</h2>
+                <p class="decription fs-5">Dit is een escape room.</p>
+              </div>
             </div>
+          </a>
+        </div>
+        <div class="col-md-2"></div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="container-fluid bg-black p-4 mt-4" id="contact">
+      <div class="container-md p-4">
+        <div class="row">
+          <div class="col-md-2"></div>
+          <div class="col-md-8 d-flex justify-content-center">
+            <h2 class="text-white">Contact</h2>
           </div>
-        </a>
-      </div>
-      <div class="col-md-2"></div>
-    </div>
-  </div>
-
-  <!-- Contact -->
-  <div class="container-fluid bg-black p-4 mt-4" id="contact">
-    <div class="container-md p-4">
-      <div class="row">
-        <div class="col-md-2"></div>
-        <div class="col-md-8 d-flex justify-content-center">
-          <h2 class="text-white">Contact</h2>
+          <div class="col-md-2"></div>
         </div>
-        <div class="col-md-2"></div>
-      </div>
-      <div class="row">
-        <div class="col-md-4">
-          <article class="fs-5 text-white">
-            Dankjewel voor het lezen van mijn portfolio. <br>Als je vragen hebt of
-            contact met mij wilt opnemen, dan kan je me bereiken via:​
-          </article>
-        </div>
-        <div class="col-md-4 mt-3">
-          <p class="fs-3 pt-4 ms-4 mt-4 text-white">
-            302788507@student.rocmondriaan.nl
-            <br />
-            <br />
-            Instagram​
-          </p>
+        <div class="row">
+          <div class="col-md-4">
+            <article class="fs-5 text-white">
+              Dankjewel voor het lezen van mijn portfolio. <br />Als je vragen
+              hebt of contact met mij wilt opnemen, dan kan je me bereiken via:​
+            </article>
+          </div>
+          <div class="col-md-4 mt-3">
+            <p class="fs-3 pt-4 ms-4 mt-4 text-white">
+              302788507@student.rocmondriaan.nl
+              <br />
+              <br />
+              Instagram​
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</body>
-
+  </body>
 </html>
